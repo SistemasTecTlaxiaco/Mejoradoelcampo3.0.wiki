@@ -1,1 +1,2 @@
-![5f9c31e3-4710-497d-a5e1-cec76e8e8ebc](https://github.com/SistemasTecTlaxiaco/Mejoradoelcampo3.0/assets/124855818/a979edd2-978c-44a1-a3a7-d42f79182f64)
+
+![80c2ee01-8d1c-4b4e-80d2-62d42ce37e43](https://github.com/SistemasTecTlaxiaco/Mejoradoelcampo3.0/assets/124855818/682e241d-f85d-45b1-937b-d7839d45de6b)
