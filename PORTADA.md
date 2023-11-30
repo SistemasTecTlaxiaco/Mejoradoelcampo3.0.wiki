@@ -1,4 +1,6 @@
-https://lh3.googleusercontent.com/dTAaf9r-euOuB5RPonkjIljNZ-dQQbzn44DoqnV-Izzx821sCmJRGAD3PsfK-2w0JpbImc5fG_7XdRkeuA0CY3htoH9QSaQGr82x_jkqdZ1nb4F0zZ90_t_yokP2mgVl=w740
+![](https://lh3.googleusercontent.com/dTAaf9r-euOuB5RPonkjIljNZ-dQQbzn44DoqnV-Izzx821sCmJRGAD3PsfK-2w0JpbImc5fG_7XdRkeuA0CY3htoH9QSaQGr82x_jkqdZ1nb4F0zZ90_t_yokP2mgVl=w740)
+
+
 TECNOLÓGICO     NACIONAL    DE    MÉXICO
 INSTITUTO    TECNOLÓGICO    DE   TLAXIACO
  
