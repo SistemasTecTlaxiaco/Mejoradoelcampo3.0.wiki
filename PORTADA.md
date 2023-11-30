@@ -1,1 +1,2 @@
- ![](C:\Users\fer.ruiz\Downloads\WhatsApp Image 2023-11-30 at 12.11.23 AM.jpeg)
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fauvirtual.tlaxiaco.tecnm.mx%2F&psig=AOvVaw2jzIdUZdAtqssz48uZHkyV&ust=1701411311916000&source=images&cd=vfe&ved=0CBEQjRxqFwoTCLiSmJmJ64IDFQAAAAAdAAAAABAE)
+https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.facebook.com%2FTecnologicoTlaxiaco%2Fphotos%2Fa.923032194500194%2F2206578922812175%2F%3Ftype%3D3&psig=AOvVaw2jzIdUZdAtqssz48uZHkyV&ust=1701411311916000&source=images&cd=vfe&ved=0CBEQjRxqFwoTCLiSmJmJ64IDFQAAAAAdAAAAABAI
