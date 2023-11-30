@@ -1,14 +1,14 @@
-1.-Ilustración 1_Diagrama de caso	
-2.-Ilustración 2-Gestionar usuarios	
-3.-Ilustración 3 - Gestionar herramientas	
-4.-Ilustración 4- Gestionar ventas	
-5.-Ilustración 5- Modelo de gestionar herramientas	
-6.-Ilustración 6-Modelo de caso de cultivos	
-7.-Ilustración 7-Caso de uso de usuarios	
-8.-Ilustración 8-Registro de usuario	
-9.-Ilustración 9-Descripcion de los registros de usuario	
-10.-Ilustración 10-Precondicion de usuarios	
-11.-Ilustración 11-paso 1 Alta de registros de usuario	
+1. Ilustración 1_Diagrama de caso	
+1. Ilustración 2-Gestionar usuarios	
+1. Ilustración 3 - Gestionar herramientas	
+1. Ilustración 4- Gestionar ventas	
+1. Ilustración 5- Modelo de gestionar herramientas	
+1. Ilustración 6-Modelo de caso de cultivos	
+1. Ilustración 7-Caso de uso de usuarios	
+1. Ilustración 8-Registro de usuario	
+1. Ilustración 9-Descripcion de los registros de usuario	
+1. Ilustración 10-Precondicion de usuarios	
+1. Ilustración 11-paso 1 Alta de registros de usuario	
 12.-Ilustración 12-paso 2 alta de registro de usuario	
 13.-Ilustración 13-paso3 registros de usuario	
 14.-Ilustración 14-paso 4registros de usuario	
