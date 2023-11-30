@@ -1,2 +1,1 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fauvirtual.tlaxiaco.tecnm.mx%2F&psig=AOvVaw2jzIdUZdAtqssz48uZHkyV&ust=1701411311916000&source=images&cd=vfe&ved=0CBEQjRxqFwoTCLiSmJmJ64IDFQAAAAAdAAAAABAE)
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.facebook.com%2FTecnologicoTlaxiaco%2Fphotos%2Fa.923032194500194%2F2206578922812175%2F%3Ftype%3D3&psig=AOvVaw2jzIdUZdAtqssz48uZHkyV&ust=1701411311916000&source=images&cd=vfe&ved=0CBEQjRxqFwoTCLiSmJmJ64IDFQAAAAAdAAAAABAI
+https://auvirtual.tlaxiaco.tecnm.mx/pluginfile.php/1/theme_moove/marketing1icon/1691688699/Tec%20Tlaxiaco%202.jpg
