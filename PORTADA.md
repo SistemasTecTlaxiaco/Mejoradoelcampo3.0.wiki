@@ -1,4 +1,4 @@
-https://user-images.githubusercontent.com/62117067/104138809-44285780-536c-11eb-9033-f90769aba12e.png
+![](https://user-images.githubusercontent.com/62117067/104138809-44285780-536c-11eb-9033-f90769aba12e.png)
 TECNOLÓGICO     NACIONAL    DE    MÉXICO
 INSTITUTO    TECNOLÓGICO    DE   TLAXIACO
  
