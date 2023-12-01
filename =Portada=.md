@@ -1,17 +1,1 @@
-TECNOLÓGICO     NACIONAL    DE   MÉXICO
-
-INSTITUTO    TECNOLÓGICO  DE  TLAXIACO
- 
-ASIGNATURA: Fundamentos de Software
- 
-PROYECTO: plataforma de la agricultura inteligente
-
-Web: 3.0
-
-SEMESTRE Y GRUPO: 5US
-
-DOCENTE: Ing. José Alfredo Román Cruz
-
-FECHA:
-
-Tlaxiaco, Oax., a 29 de Noviembre del 2023
+![WhatsApp Image 2023-12-01 at 2 13 24 PM](https://github.com/SistemasTecTlaxiaco/Mejoradoelcampo3.0/assets/143747887/7ab2f8b4-c790-40ef-91bd-4f0b0be66f90)
