@@ -16,15 +16,6 @@ Requisitos funcionales:
 ![Captura de pantalla (1076)](https://github.com/SistemasTecTlaxiaco/Mejoradoelcampo3.0/assets/90567684/3222b902-2a22-4920-b7f0-dd9fc6dbcc33)
 ![Captura de pantalla (1078)](https://github.com/SistemasTecTlaxiaco/Mejoradoelcampo3.0/assets/90567684/87001b85-f205-4ea5-b976-15bb72672405)
 
-![Captura de pantalla (1079)](https://github.com/SistemasTecTlaxiaco/Mejoradoelcampo3.0/assets/90567684/3a718089-7511-4aba-82c2-d5883b9a7731)
-![Captura de pantalla (1080)](https://github.com/SistemasTecTlaxiaco/Mejoradoelcampo3.0/assets/90567684/33ebd838-7e2f-426d-bc41-08e8d4d2a927)
-![Captura de pantalla (1081)](https://github.com/SistemasTecTlaxiaco/Mejoradoelcampo3.0/assets/90567684/2a8265bb-c4fa-4b47-8777-e7adfdd8c2ad
-![Captura de pantalla (1082)](https://github.com/SistemasTecTlaxiaco/Mejoradoelcampo3.0/assets/90567684/b9a5ae41-4d22-47fa-8e79-7d162085e750)
-![Captura de pantalla (1083)](https://github.com/SistemasTecTlaxiaco/Mejoradoelcampo3.0/assets/90567684/4d4d176c-36c4-4932-8296-9829bb96ca17)
-![Captura de pantalla (1086)](https://github.com/SistemasTecTlaxiaco/Mejoradoelcampo3.0/assets/90567684/87b93234-b658-4fc5-9be4-0def1543da3f)
-![Captura de pantalla (1087)](https://github.com/SistemasTecTlaxiaco/Mejoradoelcampo3.0/assets/90567684/00d98459-a2c1-4e2e-9fb0-5a3d4418e261)
-
-
 
 
 
