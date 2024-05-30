@@ -1,1 +1,10 @@
-.
+![image](https://github.com/SistemasTecTlaxiaco/Mejoradoelcampo3.0/assets/90567684/740b3372-75bd-4e75-8000-ceff186653c3)
+![image](https://github.com/SistemasTecTlaxiaco/Mejoradoelcampo3.0/assets/90567684/24639639-4ac2-4e5c-9ff0-ccbe57604ac1)
+![image](https://github.com/SistemasTecTlaxiaco/Mejoradoelcampo3.0/assets/90567684/bd4792c7-0253-48b9-ab11-d9d51e9d4561)
+![image](https://github.com/SistemasTecTlaxiaco/Mejoradoelcampo3.0/assets/90567684/affa17c3-b8e6-4d4c-bb07-404835463a59)
+![image](https://github.com/SistemasTecTlaxiaco/Mejoradoelcampo3.0/assets/90567684/08904b0f-f3da-4540-9902-ec36e67d9bfb)
+![image](https://github.com/SistemasTecTlaxiaco/Mejoradoelcampo3.0/assets/90567684/4a88917e-5645-4194-b50c-a31faa0e406f)
+![image](https://github.com/SistemasTecTlaxiaco/Mejoradoelcampo3.0/assets/90567684/918db8d5-1407-47ff-bd6f-8ecf4ab6e337)
+![image](https://github.com/SistemasTecTlaxiaco/Mejoradoelcampo3.0/assets/90567684/35541b9e-bbb0-48ad-92d5-2a95fbcbe02b)
+![image](https://github.com/SistemasTecTlaxiaco/Mejoradoelcampo3.0/assets/90567684/3d163a51-2aae-410e-a838-e1985d8d8dd8)
+![image](https://github.com/SistemasTecTlaxiaco/Mejoradoelcampo3.0/assets/90567684/f183f479-da0e-4061-946f-1f4376461e0d)
